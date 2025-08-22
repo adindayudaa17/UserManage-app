@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "64940954508",
+    "project_id": "taskmanager-c64ef",
+    "storage_bucket": "taskmanager-c64ef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:64940954508:android:07c728794510aa0c147ca9",
+        "android_client_info": {
+          "package_name": "com.example.coba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_4Cg7XOgbygF5b3l7W2YRe4xDRGx2a1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
